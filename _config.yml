@@ -1,3 +1,28 @@
-theme: jekyll-theme-minimal
-title: Parton Lab
-description: x
+title: Thomas G. Parton
+description: >-
+  Group Leader at the Max Planck Institute of Colloids and Interfaces.
+  Chiral self-assembly, soft matter optics, and the physics of living systems.
+url: https://labparton.github.io
+baseurl: ""
+
+author:
+  name: Thomas G. Parton
+  position: Group Leader
+  affiliation: Max Planck Institute of Colloids and Interfaces
+  department: Department of Sustainable and Bio-inspired Materials
+  location: Potsdam, Germany
+  email: thomas.parton@mpikg.mpg.de
+  orcid: 0000-0001-7153-1042
+  linkedin: thomasgparton
+  institute_profile: https://www.mpikg.mpg.de/person/130900/6771735
+
+nav:
+  - title: About
+    url: /
+  - title: Publications
+    url: /publications/
+
+markdown: kramdown
+exclude:
+  - README.md
+  - LICENSE

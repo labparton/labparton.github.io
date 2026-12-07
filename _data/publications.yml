@@ -1,0 +1,135 @@
+# Peer-reviewed publications, newest first.
+# Fields: title, authors, journal, year, details (volume/pages), doi, key (true = selected), note
+# "Parton, T. G." is automatically highlighted in bold. † = equal contribution.
+
+- title: Colloidal Deacetylation of Chitin Nanocrystals Results in Amorphous and Patchy Chitosan Chains
+  authors: Jin, T.; Heermant, S.; Mianehrow, H.; Parton, T. G.; Carone, A.; Nedielkov, R.; Ogawa, Y.; Kozuch, J.; Vignolini, S.
+  journal: ACS Nano
+  year: 2026
+  details: 20 (16), 12347–12356
+  doi: 10.1021/acsnano.5c21467
+
+- title: Tuning the Circularly Polarized Reflection from Cholesteric Hydroxypropyl Cellulose Using Molecular Photoswitches
+  authors: Hassan, F.; Chan, C. L. C.; Parton, T. G.; Wang, Z.; Shen, Q.; Li, R.; Frka-Petesic, B.; Parker, R. M.; Vignolini, S.
+  journal: Angewandte Chemie International Edition
+  year: 2026
+  details: 65 (1), e20839
+  doi: 10.1002/anie.202520839
+
+- title: Tailoring the Morphology of Cellulose Nanocrystals via Controlled Aggregation
+  authors: Ballu, K.; Lim, J.-H.; Parton, T. G.; Parker, R. M.; Frka-Petesic, B.; Lapkin, A. A.; Ogawa, Y.; Vignolini, S.
+  journal: ACS Nano
+  year: 2025
+  details: 19 (27), 25228–25242
+  doi: 10.1021/acsnano.5c05548
+
+- title: Magnetically and Optically Active Edges in Phosphorene Nanoribbons
+  authors: Ashoka, A. et al. (incl. Parton, T. G.)
+  journal: Nature
+  year: 2025
+  details: 639 (8054), 348–353
+  doi: 10.1038/s41586-024-08563-x
+  note: 6th of 21 authors
+
+- title: Angle-Resolved Optical Spectroscopy of Photonic Cellulose Nanocrystal Films Reveals the Influence of Additives on the Mechanism of Kinetic Arrest
+  authors: Parton, T. G.; Parker, R. M.; Osbild, S.; Vignolini, S.; Frka-Petesic, B.
+  journal: Soft Matter
+  year: 2024
+  details: 20, 3695–3707
+  doi: 10.1039/D4SM00155A
+  key: true
+
+- title: "Structural Color from Cellulose Nanocrystals or Chitin Nanocrystals: Self-Assembly, Optics, and Applications"
+  authors: Parton, T. G.†; Frka-Petesic, B.†; Narkevicius, A.; Lu, Z.; Ballu, K.; Honorato-Rios, C.; Droguet, B. E.; Shen, Q.; Haataja, J. S.; Ogawa, Y.; Vignolini, S.; Parker, R. M.
+  journal: Chemical Reviews
+  year: 2023
+  details: 123, 12595–12756
+  doi: 10.1021/acs.chemrev.2c00836
+  key: true
+
+- title: Three-Dimensional Operando Optical Imaging of Particle and Electrolyte Heterogeneities inside Li-Ion Batteries
+  authors: Pandya, R. et al. (incl. Parton, T. G.)
+  journal: Nature Nanotechnology
+  year: 2023
+  details: 18 (10), 1185–1194
+  doi: 10.1038/s41565-023-01466-4
+  note: 8th of 13 authors
+
+- title: Topological Invariance in Whiteness Optimisation
+  authors: Haataja, J. S.; Jacucci, G.; Parton, T. G.; Schertel, L.; Vignolini, S.
+  journal: Communications Physics
+  year: 2023
+  details: 6, 137
+  doi: 10.1038/s42005-023-01234-9
+
+- title: "Bioinspired Photonic Materials from Cellulose: Fabrication, Optical Analysis, and Applications"
+  authors: Parton, T. G.†; Parker, R. M.†; Chan, C. L. C.; Bay, M. M.; Frka-Petesic, B.; Vignolini, S.
+  journal: Accounts of Materials Research
+  year: 2023
+  details: 4 (6), 522–535
+  doi: 10.1021/accountsmr.3c00019
+  key: true
+
+- title: Chiral Se Nanobrooms with Wavelength and Polarization Sensitive Scattering
+  authors: Kwon, J.; Parton, T. G.; Choi, Y.; Lee, S.-G.; Frka-Petesic, B.; Lee, J.; Vignolini, S.; Yeom, J.
+  journal: Advanced Functional Materials
+  year: 2023
+  details: 2300927
+  doi: 10.1002/adfm.202300927
+
+- title: Structurally Colored Radiative Cooling Cellulosic Films
+  authors: Zhu, W.; Droguet, B. E.; Shen, Q.; Zhang, Y.; Parton, T. G.; Shan, X.; Parker, R. M.; De Volder, M. F. L.; Deng, T.; Vignolini, S.; Li, T.
+  journal: Advanced Science
+  year: 2022
+  details: 2202061
+  doi: 10.1002/advs.202202061
+
+- title: Revealing the Structural Coloration of Self-Assembled Chitin Nanocrystal Films
+  authors: Narkevicius, A.; Parker, R. M.; Ferrer-Orri, J.; Parton, T. G.; Lu, Z.; van de Kerkhof, G. T.; Frka-Petesic, B.; Vignolini, S.
+  journal: Advanced Materials
+  year: 2022
+  details: 2203300
+  doi: 10.1002/adma.202203300
+
+- title: Chiral Self-Assembly of Cellulose Nanocrystals Is Driven by Crystallite Bundles
+  authors: Parton, T. G.; Parker, R. M.; van de Kerkhof, G. T.; Narkevicius, A.; Haataja, J. S.; Frka-Petesic, B.; Vignolini, S.
+  journal: Nature Communications
+  year: 2022
+  details: 13, 2657
+  doi: 10.1038/s41467-022-30226-6
+  key: true
+
+- title: Polysaccharide Metabolism Regulates Structural Colour in Bacterial Colonies
+  authors: van de Kerkhof, G. T.; Schertel, L.; Catòn, L.; Parton, T. G.; Muller, K. H.; Greer, H. F.; Ingham, C. J.; Vignolini, S.
+  journal: Journal of the Royal Society Interface
+  year: 2022
+  details: 19 (190), 20220181
+  doi: 10.1098/rsif.2022.0181
+
+- title: "Hyperspectral Imaging of Photonic Cellulose Nanocrystal Films: Structure of Local Defects and Implications for Self-Assembly Pathways"
+  authors: Zhu, B.; Johansen, V. E.; Kamita, G.; Guidetti, G.; Bay, M. M.; Parton, T. G.; Frka-Petesic, B.; Vignolini, S.
+  journal: ACS Nano
+  year: 2020
+  details: 14 (11), 15361–15373
+  doi: 10.1021/acsnano.0c05785
+
+- title: "The Role of Composition: Natural Materials vs. Synthetic Composites: General Discussion"
+  authors: Ureña, E. B. et al. (incl. Parton, T. G.)
+  journal: Faraday Discussions
+  year: 2020
+  details: 223, 295–306
+  doi: 10.1039/d0fd90017f
+
+- title: "The Role of Structure: Order vs. Disorder in Bio-Photonic Systems: General Discussion"
+  authors: Ureña, E. B. et al. (incl. Parton, T. G.)
+  journal: Faraday Discussions
+  year: 2020
+  details: 223, 233–246
+  doi: 10.1039/d0fd90015j
+
+- title: "Bio-Inspired Optics: General Discussion"
+  authors: Clark, H. et al. (incl. Parton, T. G.)
+  journal: Faraday Discussions
+  year: 2020
+  details: 223, 183–194
+  doi: 10.1039/d0fd90014a

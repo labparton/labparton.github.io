@@ -1,0 +1,60 @@
+---
+layout: default
+---
+<section class="intro">
+  <h1>{{ site.author.name }}</h1>
+  <p class="role">{{ site.author.position }} · {{ site.author.department }}<br>
+  {{ site.author.affiliation }}, {{ site.author.location }}</p>
+  {% include links.html %}
+</section>
+
+<section>
+  <h2>Research</h2>
+  <p>I am a physicist working in soft matter. I study how simple nanoscale building blocks organise
+  themselves into materials with emergent properties, and how light can be used both to probe and to
+  control that organisation. Much of my work focuses on cellulose and chitin nanocrystals: sustainable,
+  rod-like colloids that spontaneously form chiral liquid crystals and dry into iridescent, structurally
+  coloured films.</p>
+
+  <div class="themes">
+    <div class="theme">
+      <h3>Self-assembly</h3>
+      <p>How colloidal particles assemble and dis-assemble, and how particle morphology, interactions and
+      kinetic arrest determine the structure of the final material.</p>
+    </div>
+    <div class="theme">
+      <h3>Chirality transfer</h3>
+      <p>How broken mirror symmetry propagates across length scales, from the twist of individual
+      nanocrystals and their bundles to the helical order of a cholesteric phase.</p>
+    </div>
+    <div class="theme">
+      <h3>Optics of soft matter</h3>
+      <p>Using visible light, through angle-resolved and hyperspectral spectroscopy and polarisation
+      imaging, to read out structure and dynamics in soft and biological materials.</p>
+    </div>
+    <div class="theme">
+      <h3>Bio-energetics</h3>
+      <p>Quantifying the thermodynamic efficiency of bacterial metabolism, combining calorimetry with
+      flux balance analysis to understand how <em>E.&nbsp;coli</em> turns nutrients into growth and heat.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Background</h2>
+  <p>Since 2023 I have led a group in the Department of Sustainable and Bio-inspired Materials at the
+  Max Planck Institute of Colloids and Interfaces, where I was a Marie Skłodowska-Curie Fellow (project
+  CINCOS, <em>Chirality in colloidal self-assembly</em>). In 2025–26 I was a visitor at the University
+  of Edinburgh, working with Prof. Wilson Poon on the thermodynamics of <em>E.&nbsp;coli</em> metabolism.
+  I did my PhD in Chemistry with Prof. Silvia Vignolini at the University of Cambridge (NanoDTC), followed
+  by an EPSRC Doctoral Prize Fellowship there. Before that I studied physics at University College London, with an
+  exchange year at Caltech, and theoretical physics at Cambridge (MASt, Part III Mathematics).</p>
+</section>
+
+<section>
+  <h2>Selected publications</h2>
+  <ol class="pubs">
+    {% for p in site.data.publications %}{% if p.key %}{% include publication.html pub=p %}{% endif %}{% endfor %}
+  </ol>
+  <p><a class="more" href="{{ '/publications/' | relative_url }}">All publications →</a></p>
+</section>
