@@ -1,6 +1,19 @@
 {% assign p = include.pub %}
-<li class="pub{% if p.key %} key{% endif %}">
+{% capture ref %}
   <span class="pub-title">{% if p.doi %}<a href="https://doi.org/{{ p.doi }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</span>
   <span class="pub-authors">{{ p.authors | replace: "Parton, T. G.", "<strong>Parton, T. G.</strong>" }}</span>
   <span class="pub-venue"><em>{{ p.journal }}</em> {{ p.year }}{% if p.details %}, {{ p.details }}{% endif %}{% if p.note %} <span class="tag">{{ p.note }}</span>{% endif %}</span>
+{% endcapture %}
+{% if include.summaries %}
+<li class="pub{% if p.key %} key{% endif %}">
+  <div class="pub-row">
+    <div class="pub-ref">{{ ref }}</div>
+    {% if p.summary or p.contribution %}<div class="pub-summary">
+      {% if p.summary %}{{ p.summary | markdownify }}{% endif %}
+      {% if p.contribution %}<p class="pub-role"><span>My role</span> {{ p.contribution | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>{% endif %}
+    </div>{% endif %}
+  </div>
 </li>
+{% else %}
+<li class="pub{% if p.key %} key{% endif %}"><div class="pub-ref">{{ ref }}</div></li>
+{% endif %}

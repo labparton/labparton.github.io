@@ -25,6 +25,7 @@ body {
 }
 
 .wrap { max-width: var(--max); margin: 0 auto; padding: 0 1.25rem; }
+.wrap.wide { max-width: 70rem; }
 
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; text-underline-offset: 3px; }
@@ -67,7 +68,7 @@ h2.year { font-size: 1rem; color: var(--muted); border: 0; margin: 2rem 0 .5rem;
 .pubs.numbered { list-style: decimal; padding-left: 2rem; }
 .pubs.numbered li::marker { color: var(--muted); font-size: .85rem; }
 .pub { margin: 0 0 1.15rem; }
-.pub > span { display: block; }
+.pub-ref > span { display: block; }
 .pub-title { color: var(--heading); font-weight: 500; }
 .pub-title a { color: var(--heading); }
 .pub-title a:hover { color: var(--accent); }
@@ -75,10 +76,27 @@ h2.year { font-size: 1rem; color: var(--muted); border: 0; margin: 2rem 0 .5rem;
 .pub-authors strong { color: var(--text); font-weight: 600; }
 .pub-venue { color: var(--muted); font-size: .9rem; }
 .pub-venue em { color: var(--text); }
-.pub.key { border-left: 2px solid var(--accent); padding-left: .8rem; margin-left: -.9rem; }
-.pubs.numbered .pub.key { margin-left: 0; }
 .tag { font-size: .75rem; border: 1px solid var(--border); border-radius: 4px; padding: 0 .35rem; margin-left: .3rem; white-space: nowrap; }
 .more { font-weight: 500; }
+
+/* Two-column rows: reference | plain-language summary */
+.wide .pubs.numbered .pub { padding: 1.1rem 0; margin: 0; border-top: 1px solid var(--border); }
+.wide .pubs.numbered .pub:first-child { border-top: 0; padding-top: .2rem; }
+.pub-row { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 2.5rem; }
+.pub-summary { font-size: .93rem; color: var(--text); }
+.pub-summary p { margin: 0 0 .6rem; }
+.pub-summary p:last-child { margin-bottom: 0; }
+.pub-role { color: var(--muted); }
+.pub-role span { color: var(--accent-3); font-size: .75rem; font-weight: 600; text-transform: uppercase; letter-spacing: .06em; margin-right: .35rem; }
+/* Key papers: accent bar on the reference only */
+.pub.key { border-left: 0; padding-left: 0; margin-left: 0; }
+.pub.key .pub-ref { border-left: 2px solid var(--accent); padding-left: .8rem; margin-left: -.9rem; }
+.pubs.numbered .pub.key .pub-ref { margin-left: 0; }
+
+@media (max-width: 860px) {
+  .pub-row { grid-template-columns: 1fr; gap: .7rem; }
+  .pub-summary { padding-left: .9rem; border-left: 1px solid var(--border); }
+}
 
 /* Footer */
 .site-footer { border-top: 1px solid var(--border); color: var(--muted); font-size: .88rem; padding: 1.5rem 0 2.5rem; }
@@ -88,5 +106,4 @@ h2.year { font-size: 1rem; color: var(--muted); border: 0; margin: 2rem 0 .5rem;
   html { font-size: 16px; }
   h1 { font-size: 1.7rem; }
   nav a { margin-left: 1rem; }
-  .pub.key { margin-left: 0; }
 }

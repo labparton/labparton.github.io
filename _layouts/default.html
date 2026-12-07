@@ -10,7 +10,7 @@
 </head>
 <body>
   <header class="site-header">
-    <div class="wrap header-inner">
+    <div class="wrap{% if page.wide %} wide{% endif %} header-inner">
       <a class="site-name" href="{{ '/' | relative_url }}">{{ site.author.name }}</a>
       <nav>
         {% for item in site.nav %}
@@ -21,12 +21,12 @@
     <div class="spectrum"></div>
   </header>
 
-  <main class="wrap">
+  <main class="wrap{% if page.wide %} wide{% endif %}">
     {{ content }}
   </main>
 
   <footer class="site-footer">
-    <div class="wrap">
+    <div class="wrap{% if page.wide %} wide{% endif %}">
       <span>© {{ site.time | date: "%Y" }} {{ site.author.name }}</span>
       {% include links.html %}
     </div>

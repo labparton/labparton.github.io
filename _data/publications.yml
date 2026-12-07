@@ -1,6 +1,13 @@
 # Peer-reviewed publications, newest first.
 # Fields: title, authors, journal, year, details (volume/pages), doi, key (true = selected), note
 # "Parton, T. G." is automatically highlighted in bold. † = equal contribution.
+#
+# Optional plain-language text, shown in a second column on the Publications page (Markdown allowed):
+#   summary: |
+#     First paragraph: what the paper is about and why it matters.
+#
+#     Second paragraph (optional): use "|" as above so blank lines start new paragraphs.
+#   contribution: What I did (shown as "My role").
 
 - title: Colloidal Deacetylation of Chitin Nanocrystals Results in Amorphous and Patchy Chitosan Chains
   authors: Jin, T.; Heermant, S.; Mianehrow, H.; Parton, T. G.; Carone, A.; Nedielkov, R.; Ogawa, Y.; Kozuch, J.; Vignolini, S.
